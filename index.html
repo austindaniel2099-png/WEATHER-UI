@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="logo">☀️ Weather Now</div>
+      <div class="units">
+        <button>Units ▾</button>
+      </div>
+    </header>
+
+    <h1 class="title">How’s the sky looking today?</h1>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search for a place…" />
+      <button>Search</button>
+    </div>
+
+    <div class="main">
+      <!-- LEFT BIG CARD -->
+      <div class="big-card">
+        <h2>Berlin, Germany</h2>
+        <p>Tuesday, Aug 5, 2025</p>
+        <div class="temp-row">
+          <div class="sun">☀️</div>
+          <div class="temp">68°</div>
+        </div>
+      </div>
+
+      <!-- RIGHT HOURLY CARD -->
+      <div class="hourly-card">
+        <div class="hour-title">
+          <span>Hourly forecast</span>
+          <button class="small-btn">Tuesday ▾</button>
+        </div>
+
+        <ul class="hour-list">
+          <li><span>3 PM</span> <span>🌥️ 68°</span></li>
+          <li><span>4 PM</span> <span>🌥️ 68°</span></li>
+          <li><span>5 PM</span> <span>☀️ 68°</span></li>
+          <li><span>6 PM</span> <span>🌥️ 66°</span></li>
+          <li><span>7 PM</span> <span>🌧️ 66°</span></li>
+          <li><span>8 PM</span> <span>🌧️ 64°</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SMALL INFO CARDS -->
+    <div class="stats">
+      <div class="box">Feels Like<br /><b>64°</b></div>
+      <div class="box">Humidity<br /><b>46%</b></div>
+      <div class="box">Wind<br /><b>9 mph</b></div>
+      <div class="box">Precipitation<br /><b>0 in</b></div>
+    </div>
+
+    <!-- DAILY FORECAST -->
+    <div class="daily-title">Daily forecast</div>
+
+    <div class="daily">
+      <div class="day">Tue<br />🌧️<br />68° / 57°</div>
+      <div class="day">Wed<br />🌧️<br />70° / 59°</div>
+      <div class="day">Thu<br />☀️<br />75° / 57°</div>
+      <div class="day">Fri<br />🌥️<br />77° / 55°</div>
+      <div class="day">Sat<br />🌦️<br />70° / 59°</div>
+      <div class="day">Sun<br />🌧️<br />77° / 61°</div>
+      <div class="day">Mon<br />🌫️<br />75° / 59°</div>
+    </div>
+  </body>
+</html>
